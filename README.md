@@ -1,14 +1,17 @@
-# OpsDash-1775155890
+# Opsdash 1775155890
 
-A lightweight ops dashboard with Express APIs and a statically served UI.
+Monochrome light-themed ops dashboard with Express API and static UI.
 
 ## Run locally
+```bash
+npm install
+npm start  # http://localhost:4000
+```
 
-
-## API
+## Endpoints
 - GET /api/health
 - GET/POST /api/assets
 - GET/POST /api/tickets
 - POST /api/tickets/:id/close
-- GET/POST /api/energy-logs
+- GET/POST /api/energy
 - GET /api/dashboard
